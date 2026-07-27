@@ -1,0 +1,195 @@
+# ========================================================= #
+#              NGVKflags - Конфигурация Плагина            #
+# ========================================================= #
+
+settings:
+  # Приоритет суффикса в LuckPerms
+  suffix-priority: 100
+  # Задержка между выбором флагов (в секундах)
+  cooldown-seconds: 3
+
+sounds:
+  enabled: true
+  gui-open: "BLOCK_CHEST_OPEN"
+  flag-select: "ENTITY_PLAYER_LEVELUP"
+  flag-reset: "UI_BUTTON_CLICK"
+  error: "ENTITY_VILLAGER_NO"
+
+messages:
+  no-permission: "&#FFB7B2✕ У вас нет прав на использование этой команды!"
+  reload: "&#B5D8CC✓ Конфигурация плагина успешно перезагружена."
+  flag-set: "&#B5D8CC✓ Вы успешно установили флаг %char% &#B5D8CCв ваш титул!"
+  flag-set-admin: "&#B5D8CC✓ Вы установили флаг %flag% игроку %player%."
+  flag-removed: "&#E2C2C6✓ Ваш флаг был успешно сброшен."
+  flag-removed-admin: "&#E2C2C6✓ Вы сбросили флаг игроку %player%."
+  cooldown: "&#FFB7B2✕ Подождите %seconds% сек. перед повторным выбором флага!"
+  player-not-found: "&#FFB7B2✕ Игрок не найден на сервере!"
+  flag-not-found: "&#FFB7B2✕ Указанный флаг не найден!"
+
+actionbar:
+  enabled: true
+  flag-set: "&#B5D8CC★ Выбран новый флаг: %char%"
+  flag-removed: "&#E2C2C6✕ Флаг удален"
+
+gui:
+  title: "Выбор флага"
+  size: 54
+
+  selected-lore-line: "&#B5D8CC✔ Выбран данный флаг"
+
+  filler:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+
+  reset-item:
+    enabled: true
+    slot: 49
+    material: BARRIER
+    name: "&#FFB7B2✕ Сбросить текущий флаг"
+    lore:
+      - ""
+      - "&#E8DFF5Нажмите, чтобы удалить свой"
+      - "&#E8DFF5текущий флаг из титула."
+
+# Список доступных флагов
+flags:
+  armenia:
+    slot: 10
+    char: "ꑐ"
+    material: PAPER
+    name: "&#F2D1C9Армения"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  belarus:
+    slot: 11
+    char: "ꑑ"
+    material: PAPER
+    name: "&#F2D1C9Беларусь"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  estonia:
+    slot: 12
+    char: "ꑒ"
+    material: PAPER
+    name: "&#F2D1C9Эстония"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  georgia:
+    slot: 13
+    char: "ꑓ"
+    material: PAPER
+    name: "&#F2D1C9Грузия"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  kazakhstan:
+    slot: 14
+    char: "ꑔ"
+    material: PAPER
+    name: "&#F2D1C9Казахстан"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  lithuania:
+    slot: 15
+    char: "ꑕ"
+    material: PAPER
+    name: "&#F2D1C9Литва"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  paraguay:
+    slot: 16
+    char: "ꑖ"
+    material: PAPER
+    name: "&#F2D1C9Парагвай"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  romania:
+    slot: 19
+    char: "ꑗ"
+    material: PAPER
+    name: "&#F2D1C9Румыния"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  russia:
+    slot: 20
+    char: "ꑘ"
+    material: PAPER
+    name: "&#F2D1C9Россия"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  slovakia:
+    slot: 21
+    char: "ꑙ"
+    material: PAPER
+    name: "&#F2D1C9Словакия"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  tokelau:
+    slot: 22
+    char: "ꑚ"
+    material: PAPER
+    name: "&#F2D1C9Токелау"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  turkmenistan:
+    slot: 23
+    char: "ꑛ"
+    material: PAPER
+    name: "&#F2D1C9Туркменистан"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  ukraine:
+    slot: 24
+    char: "ꑜ"
+    material: PAPER
+    name: "&#F2D1C9Украина"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"
+
+  uzbekistan:
+    slot: 25
+    char: "ꑝ"
+    material: PAPER
+    name: "&#F2D1C9Узбекистан"
+    lore:
+      - "&#E8DFF5Иконка: %char%"
+      - ""
+      - "&#B5D8CC▶ Нажмите, чтобы выбрать"

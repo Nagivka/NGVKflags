@@ -1,0 +1,18 @@
+name: NGVKflags
+version: '1.0'
+main: ua.nagivka.nGVKflags.NGVKflags
+api-version: '1.21'
+depend: [LuckPerms]
+softdepend: [PlaceholderAPI, Oraxen]
+
+commands:
+  flags:
+    description: Основная команда меню выбора флага
+    aliases: [flag, countryflags]
+    permission: ngvkflags.use
+
+permissions:
+  ngvkflags.use:
+    default: true
+  ngvkflags.admin:
+    default: op
